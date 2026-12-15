@@ -2,7 +2,7 @@
 
 **Full-Stack Engineer · NestJS · React · React Native** — I build secure, production systems: payment and third-party integrations, audit-compliant portals, dashboards, and AI features.
 
-I started out in security as a vulnerability researcher on Bugcrowd, freelanced on web projects for international clients, and today I'm a **Full Stack AI Engineer at [Tekrowe](https://tekrowe.com)**.
+I got into security by hunting bugs on Bugcrowd in my own time, for fun, freelanced on web projects for international clients, and today I'm a **Full Stack AI Engineer at [Tekrowe](https://tekrowe.com)**.
 
 - 🔐 **Security-minded:** NIST SP 800-53 audit controls, air-gapped deployments, DNS / SSL hardening
 - 💳 **Integrations:** Stripe, Authorize.net, DocuSign, Twilio, Google Maps, LiveKit
